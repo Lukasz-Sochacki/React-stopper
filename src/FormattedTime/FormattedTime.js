@@ -1,6 +1,6 @@
-import styles from './Time.module.scss';
+import styles from './FormattedTime.module.scss';
 
-const Time = (props) => {
+const FormattedTime = (props) => {
   const time = props.time;
 
   const formatTime = (ms) => {
@@ -24,4 +24,4 @@ const Time = (props) => {
   return <div className={styles.stopper}>{formatTime(time)}</div>;
 };
 
-export default Time;
+export default FormattedTime;

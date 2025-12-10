@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import Time from './Time/Time';
 import styles from './App.module.scss';
+import FormattedTime from './FormattedTime/FormattedTime';
 
 const App = () => {
   const [actualTime, setActualTime] = useState(0);
@@ -28,7 +28,7 @@ const App = () => {
 
   return (
     <div>
-      <Time time={actualTime} />
+      <FormattedTime time={actualTime} />
       <button onClick={start}>START</button>
       <button onClick={stop}>STOP</button>
       <button onClick={reset}>RESET</button>
